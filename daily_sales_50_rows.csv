@@ -1,0 +1,51 @@
+Transaction_ID,Date,Category,Product_Name,Units_Sold,Unit_Price,Sales_Amount,Store_Location,Salesperson
+1,2026-01-01,Electronics,Laptop,5,140,700,Mall,Jordan
+2,2026-01-02,Electronics,Laptop,7,31,217,Downtown,Alex
+3,2026-01-03,Clothing,Jeans,1,302,302,Mall,Casey
+4,2026-01-04,General,Gift Card,8,316,2528,Airport,Alex
+5,2026-01-05,Clothing,Shoes,6,157,942,Mall,Jordan
+6,2026-01-06,Home,Lamp,2,209,418,Downtown,Taylor
+7,2026-01-07,Home,Desk,1,388,388,West Side,Casey
+8,2026-01-08,Electronics,Monitor,2,297,594,Airport,Casey
+9,2026-01-09,Home,Chair,2,38,76,Mall,Taylor
+10,2026-01-10,Electronics,Headphones,2,209,418,Airport,Sam
+11,2026-01-11,Home,Chair,6,196,1176,Mall,Taylor
+12,2026-01-12,Electronics,Headphones,4,98,392,West Side,Sam
+13,2026-01-13,Home,Chair,6,446,2676,Downtown,Jordan
+14,2026-01-14,Electronics,Tablet,7,152,1064,Downtown,Jordan
+15,2026-01-15,Sports,Water Bottle,6,123,738,West Side,Sam
+16,2026-01-16,General,Gift Card,5,86,430,Mall,Casey
+17,2026-01-17,Sports,Yoga Mat,7,474,3318,West Side,Taylor
+18,2026-01-18,Clothing,Jeans,8,61,488,Downtown,Alex
+19,2026-01-19,Clothing,Jeans,7,320,2240,Downtown,Sam
+20,2026-01-20,General,Utility Item,8,285,2280,Airport,Casey
+21,2026-01-21,Electronics,Laptop,5,408,2040,Airport,Alex
+22,2026-01-22,Home,Cookware,3,247,741,Downtown,Taylor
+23,2026-01-23,Sports,Basketball,2,460,920,Airport,Casey
+24,2026-01-24,Sports,Basketball,3,206,618,Mall,Casey
+25,2026-01-25,Sports,Basketball,6,265,1590,Downtown,Alex
+26,2026-01-26,Home,Desk,4,44,176,Mall,Casey
+27,2026-01-27,Electronics,Laptop,8,432,3456,Downtown,Casey
+28,2026-01-28,Clothing,Jeans,8,499,3992,Mall,Taylor
+29,2026-01-29,Sports,Water Bottle,7,123,861,Mall,Taylor
+30,2026-01-30,General,Utility Item,6,239,1434,West Side,Alex
+31,2026-01-31,Clothing,Jeans,2,188,376,Downtown,Casey
+32,2026-02-01,Sports,Basketball,4,18,72,Downtown,Alex
+33,2026-02-02,Clothing,T-Shirt,1,455,455,Airport,Alex
+34,2026-02-03,Sports,Basketball,5,357,1785,West Side,Jordan
+35,2026-02-04,Sports,Basketball,8,139,1112,West Side,Sam
+36,2026-02-05,Clothing,T-Shirt,2,352,704,West Side,Taylor
+37,2026-02-06,General,Accessory,8,457,3656,Downtown,Alex
+38,2026-02-07,Electronics,Monitor,6,424,2544,Downtown,Jordan
+39,2026-02-08,Clothing,Jeans,8,86,688,West Side,Jordan
+40,2026-02-09,Home,Cookware,4,462,1848,Downtown,Sam
+41,2026-02-10,Sports,Basketball,1,348,348,Downtown,Alex
+42,2026-02-11,Clothing,Jeans,7,263,1841,West Side,Jordan
+43,2026-02-12,General,Gift Card,3,209,627,Downtown,Sam
+44,2026-02-13,Home,Cookware,5,231,1155,West Side,Jordan
+45,2026-02-14,Clothing,Jacket,4,44,176,Downtown,Taylor
+46,2026-02-15,Electronics,Laptop,8,272,2176,Mall,Alex
+47,2026-02-16,Sports,Basketball,3,50,150,Downtown,Jordan
+48,2026-02-17,General,Gift Card,4,311,1244,Downtown,Casey
+49,2026-02-18,Electronics,Monitor,6,493,2958,Airport,Jordan
+50,2026-02-19,Home,Chair,5,217,1085,Mall,Taylor
